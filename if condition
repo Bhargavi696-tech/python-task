@@ -1,0 +1,26 @@
+#Write a program to check if a given number is in the range 1 to 100 or not, and provide a clear output indicating whether the number is within the range.
+num=int(input("ennter the number between 1 to 100:"))
+if num>1 and num<100:
+    print("number is within range")
+else:
+    print("number is without range")
+
+#Write a program to accept a person's salary and calculate tax based on the following conditions:
+# Salary ≤ 2,50,000 → No tax
+# 2,50,001 – 5,00,000 → 5% tax on the amount above 2,50,000
+# 5,00,001 – 10,00,000 → 7% tax on the amount above 2,50,000 (first 2,50,000 is tax-free, next 2,50,000 is 5%, and the remaining is 7%)salary=int(input("enter the salary:"))
+salary = float(input("Enter the salary: "))
+
+if salary <= 250000:
+    tax = 0
+
+elif salary <= 500000:
+    tax = (salary - 250000) * 0.05
+
+elif salary <= 1000000:
+    tax = (250000 * 0.05) + (salary - 500000) * 0.07
+
+else:
+    tax = (250000 * 0.05) + (500000 * 0.07) + (salary - 1000000) * 0.10
+
+print("Tax to be paid =", tax)
